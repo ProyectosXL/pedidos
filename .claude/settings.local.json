@@ -5,7 +5,8 @@
       "PowerShell(& C:\\\\xampp\\\\php\\\\php.exe \"C:\\\\Users\\\\SANTOS~1.GAR\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\v--pedidos\\\\1a9bd82c-bbb6-40aa-a231-90d70e323eb1\\\\scratchpad\\\\leer_sp.php\")",
       "PowerShell(& C:\\\\xampp\\\\php\\\\php.exe -l V:\\\\pedidos\\\\class\\\\CrearPedido.php)",
       "PowerShell(& C:\\\\xampp\\\\php\\\\php.exe -l V:\\\\pedidos\\\\grupo\\\\pedidos\\\\cargarPedidoNuevoCordoba.php)",
-      "PowerShell(& C:\\\\xampp\\\\php\\\\php.exe \"C:\\\\Users\\\\SANTOS~1.GAR\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\v--pedidos\\\\1a9bd82c-bbb6-40aa-a231-90d70e323eb1\\\\scratchpad\\\\test_comprometer.php\")"
+      "PowerShell(& C:\\\\xampp\\\\php\\\\php.exe \"C:\\\\Users\\\\SANTOS~1.GAR\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\v--pedidos\\\\1a9bd82c-bbb6-40aa-a231-90d70e323eb1\\\\scratchpad\\\\test_comprometer.php\")",
+      "PowerShell(Test-Path v:\\\\.env; & \"C:\\\\Users\\\\SANTOS~1.GAR\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\0cbc7a1b684323f0\\\\0398720f-e19d-4759-8409-3e4fcc10e6a2\\\\scratchpad\\\\diag.ps1\")"
     ]
   }
 }

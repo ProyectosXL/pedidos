@@ -184,10 +184,11 @@ class Pedido {
         "
         SET DATEFORMAT YMD
 
-        SELECT CAST(A.FECHA_PEDI AS DATE)FECHA, B.COD_ARTICU, C.DESCRIPCIO, CAST(B.CANT_PEDID AS FLOAT) CANT FROM GVA03 B
+        SELECT CAST(A.FECHA_PEDI AS DATE)FECHA, B.COD_ARTICU, ISNULL(C.DESCRIPCIO, '(artículo no encontrado)') DESCRIPCIO, CAST(B.CANT_PEDID AS FLOAT) CANT FROM GVA03 B
         INNER JOIN GVA21 A
         ON A.NRO_PEDIDO = B.NRO_PEDIDO AND A.TALON_PED = B.TALON_PED
-        INNER JOIN STA11 C
+        -- LEFT JOIN: una línea con código inexistente en STA11 no debe desaparecer del detalle
+        LEFT JOIN STA11 C
         ON B.COD_ARTICU = C.COD_ARTICU
         WHERE A.TALON_PED IN ($talonarios) AND A.NRO_PEDIDO = '$pedido'
         AND A.COD_CLIENT = '$suc'
@@ -197,7 +198,12 @@ class Pedido {
         try{
 
             $stmt = sqlsrv_query($cid, $sql);
-            
+            $v = [];
+            if ($stmt === false) {
+                error_log("traerDetallePedido: " . print_r(sqlsrv_errors(), true));
+                return $v;
+            }
+
             while ($row = sqlsrv_fetch_array($stmt,SQLSRV_FETCH_ASSOC)) {
 
                 $v[] = $row;
@@ -205,7 +211,7 @@ class Pedido {
             }
 
             return $v;
-        } 
+        }
         catch(\Throwable $th){
             die("Error en sqlsrv_exec");
         };
