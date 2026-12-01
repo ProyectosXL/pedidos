@@ -244,7 +244,7 @@ if ($esClienteExterno) {
                 'success' => false,
                 'error'   => 'Crédito insuficiente',
                 'mensaje' => sprintf(
-                    'Crédito insuficiente. Disponible: %s. El pedido requiere: %s',
+                    'Crédito insuficiente. Disponible: %s. El pedido requiere: %s. Contactá a Silvia.freire@xl.com.ar para que revisen tu crédito.',
                     $totalDisponibleFormateado,
                     $montoPedidoActualFormateado
                 ),

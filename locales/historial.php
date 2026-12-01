@@ -9,7 +9,7 @@ require_once __DIR__.'/class/pedido.php';
 // Inicialización
 $pedido = new Pedido();
 $codClient = $_SESSION['codClient'];
-$usuarioUy = $_SESSION['usuarioUy'];
+$usuarioUy = $_SESSION['usuarioUy'] ?? 0;
 $suc = $_SESSION['numsuc'];
 
 // Obtener datos básicos

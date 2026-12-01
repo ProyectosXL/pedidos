@@ -104,7 +104,9 @@ function confirmarVaciarCarrito() {
         <p class="confirm-modal-note" style="background: #fef2f2; border-left: 4px solid #ef4444; color: #7f1d1d;">
             <i class="fas fa-exclamation-triangle"></i>
             El monto total del pedido supera el cupo de crédito disponible.
-            Reducí las cantidades o contactá a tu ejecutivo de cuenta.
+            Reducí las cantidades o contactá a
+            <a href="mailto:Silvia.freire@xl.com.ar" style="color: #7f1d1d; font-weight: 600;">Silvia.freire@xl.com.ar</a>
+            para que revisen tu crédito.
         </p>
         <div class="confirm-modal-actions">
             <button type="button" class="btn-confirm-cancel" onclick="cerrarCreditoModal()" style="width: 100%;">
